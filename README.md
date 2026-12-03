@@ -21,7 +21,6 @@ python scripts/fig1_schematic.py           # -> figs/fig1.pdf
 python scripts/fig2_linear.py              # -> figs/fig2.pdf (pure linear theory)
 python scripts/fig3_nonlinear.py           # -> figs/fig3.pdf (needs data: cortex, sweeps, hopf)
 python scripts/fig4_channel.py             # -> figs/fig4.pdf (needs data: channel)
-python scripts/fig5_regimes.py             # -> figs/fig5.pdf (PRX Life version only)
 ```
 Individual data sets: `python scripts/make_data.py cortex|sweeps|hopf|channel`. Add `--quick` for a fast test with shorter runs (numbers then differ from the paper).
 
@@ -44,8 +43,7 @@ Outputs go to `explore_out/`. The `tutorial.ipynb` notebook walks through the sa
 | `fuelgel/linear.py` | Jacobian, growth rates, adiabatic form `k^2[F(k)-1]`, exact neutral curve, band edges, Hopf threshold, regime classification, phase diagrams | Sec. III, Apps. C-E |
 | `fuelgel/cortex1d.py` | pseudo-spectral IMEX solver of the reduced 1D model | Eqs. (11), Sec. IV, App. G |
 | `fuelgel/channel.py` | channel solver, amplitude equation, `Lambda`, `Phi` | Eqs. (19)-(21), Sec. V, App. F |
-| `fuelgel/analysis.py` | foci counting, dominant frequency | |
-| `fuelgel/experiments.py` | rate criterion `r_c > (Pe-1) k_s`, screening length in physical units | PRX Life version, Sec. VI |
+| `fuelgel/analysis.py` | foci counting, dominant frequency | 
 
 ## Parameters and symbols
 
